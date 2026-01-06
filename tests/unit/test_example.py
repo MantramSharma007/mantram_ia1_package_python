@@ -1,0 +1,30 @@
+"""
+A test module that tests your example module.
+
+Some people prefer to write tests in a test file for each function or
+method/ class. Others prefer to write tests for each module. That decision
+is up to you. This test example provides a single test for the example.py
+module.
+"""
+
+from pyospackage_mantram.example import add_numbers
+
+def test_add_numbers():
+    """
+    Test that add_numbers works as expected.
+
+    A single line docstring for tests is generally sufficient.
+    """
+    out = add_numbers(1, 2)
+    expected_out = 3
+    assert out == expected_out, f"Expected {expected_out} but got {out}"
+
+def test_exponentiate_numbers():
+    """
+    Test that exponentiate_numbers works as expected.
+    """
+    from pyospackage_mantram.example import exponentiate_numbers
+
+    out = exponentiate_numbers(2, 3)
+    expected_out = 8
+    assert out == expected_out, f"Expected {expected_out} but got {out}"
